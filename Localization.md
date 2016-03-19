@@ -1,0 +1,32 @@
+## Localization
+
+### General Information
+
+Translations are stored inside the l10n directory within l10n.jar. English files which should be used as a basis for translations are as follows:
+
+* button_en.properties - Buttons
+* flower_en.properties - Flower menus
+* pagina_en.properties - Pagina (extended tooltip text, lores, etc)
+* tooltip_en.properties - Tooltips
+* window_en.properties - Window titles
+* ~~label_en.properties - Labels~~ [not supported yet]
+
+All files use UNIX style lines endings and UTF-8 encoding.
+Translations should be named as `*_XX.properties`, where `XX` is ISO 639-1 language code http://www.loc.gov/standards/iso639-2/php/code_list.php
+
+To add new translation, simply add the new files to l10n.jar and change the language in Options > UI Settings.
+
+Note that extra care needs to be taken when editing strings which include formatting code (see below) since it might break the client if edited incorrectly.
+
+```
+$img[gfx/hud/chr/unarmed]
+$col[255,128,128]{Oppressive}
+i{"Ettinaz saw the signs"}
+\n
+```  
+
+### Updating & Managing Existing Translations
+
+Since base English files are generated directly from the client, i.e. from the resources so far discovered by the character, some things might be missing. Thus the base files will be updated periodically to include new strings.
+
+In order to get list of strings missing from your translation, place l10n.jar into the same directory as l10ndiff utility and run: _**TODO**_

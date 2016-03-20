@@ -27,6 +27,9 @@ i{"Ettinaz saw the signs"}
 
 ### Updating & Managing Existing Translations
 
-Since base English files are generated directly from the client, i.e. from the resources so far discovered by the character, some things might be missing. Thus the base files will be updated periodically to include new strings.
+Since base English files are generated directly from the client, i.e. from the resources so far discovered by the character, some things might be missing. Thus the base files will be periodically updated to include new strings.
 
-In order to get list of strings missing from your translation, place l10n.jar into the same directory as l10ndiff utility and run: _**TODO**_
+In order to get list of strings missing from your translation, place l10n.jar into the same directory as [locdiff](http://locdiff) (source is [here](https://github.com/romovs/amber/blob/master/etc/locdiff/Main.java)) utility and execute from a command line by passing the language code of your localization as an argument e.g.:
+
+Windows: `run.bat ru`   
+OS X/Linux: `./run.sh ru`

@@ -15,8 +15,9 @@ All files use UNIX style lines endings and UTF-8 encoding.
 Translations should be named as `*_XX.properties`, where `XX` is ISO 639-1 language code http://www.loc.gov/standards/iso639-2/php/code_list.php
 
 To add new translation, simply add the new files to l10n.jar and change the language in Options > UI Settings.
+Note that `tooltip_XX.properties` file is mandatory, while all others can be omitted if the translation is not ready yet.
 
-Note that extra care needs to be taken when editing strings which include formatting code (see below) since it might break the client if edited incorrectly.
+Also extra care must be taken when editing strings which include formatting code (see below) since it might break the client if edited incorrectly.
 
 ```
 $img[gfx/hud/chr/unarmed]
@@ -29,7 +30,7 @@ i{"Ettinaz saw the signs"}
 
 Since base English files are generated directly from the client, i.e. from the resources so far discovered by the character, some things might be missing. Thus the base files will be periodically updated to include new strings.
 
-In order to get list of strings missing from your translation, place l10n.jar into the same directory as [locdiff](http://locdiff) (source is [here](https://github.com/romovs/amber/blob/master/etc/locdiff/Main.java)) utility and execute from a command line by passing the language code of your localization as an argument e.g.:
+In order to get list of strings missing from your translation, place l10n.jar into the same directory as [locdiff](https://github.com/romovs/amber/releases/download/1.29.0/locdiff.zip) (source is [here](https://github.com/romovs/amber/blob/master/etc/locdiff/Main.java)) utility and execute from a command line by passing the language code of your localization as an argument e.g.:
 
 Windows: `run.bat ru`   
 OS X/Linux: `./run.sh ru`

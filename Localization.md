@@ -12,7 +12,13 @@ Translations are stored inside the l10n directory within l10n.jar. English files
 * label_en.properties - Labels
 * msg_en.properties - System messages
 
-All files use UNIX style lines endings and UTF-8 encoding.
+All files use UNIX style lines endings and UTF-8 encoding and have a `KEY = VALUE` structure, for example:
+```
+Pick\ cone = Pick cone
+gfx/invobjs/ashenrobe = Ashen Robes
+```
+`KEY`, that is, everything on the left side of `=` should be kept intact when translating as it's used internally by the client.
+
 Translations should be named as `*_XX.properties`, where `XX` is ISO 639-1 language code http://www.loc.gov/standards/iso639-2/php/code_list.php
 
 To add new translation, simply add the new files to l10n.jar and change the language in Options > UI Settings.

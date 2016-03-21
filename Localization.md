@@ -9,7 +9,8 @@ Translations are stored inside the l10n directory within l10n.jar. English files
 * pagina_en.properties - Pagina (extended tooltip text, lores, etc)
 * tooltip_en.properties - Tooltips
 * window_en.properties - Window titles
-* ~~label_en.properties - Labels~~ [not supported yet]
+* label_en.properties - Labels
+* msg_en.properties - System messages
 
 All files use UNIX style lines endings and UTF-8 encoding.
 Translations should be named as `*_XX.properties`, where `XX` is ISO 639-1 language code http://www.loc.gov/standards/iso639-2/php/code_list.php

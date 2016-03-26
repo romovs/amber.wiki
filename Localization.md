@@ -11,6 +11,7 @@ Translations are stored inside the l10n directory within l10n.jar. English files
 * window_en.properties - Window titles
 * label_en.properties - Labels
 * msg_en.properties - System messages
+* action_en.properties - Tooltips for actions menu
 
 All files use UNIX style lines endings and UTF-8 encoding and have a `KEY = VALUE` structure, for example:
 ```
@@ -37,7 +38,12 @@ i{"Ettinaz saw the signs"}
 
 Since base English files are generated directly from the client, i.e. from the resources so far discovered by the character, some things might be missing. Thus the base files will be periodically updated to include new strings.
 
-In order to get list of strings missing from your translation, place l10n.jar into the same directory as [locdiff](https://github.com/romovs/amber/releases/download/1.29.0/locdiff.zip) (source is [here](https://github.com/romovs/amber/blob/master/etc/locdiff/Main.java)) utility and execute from a command line by passing the language code of your localization as an argument e.g.:
+In order to get list of strings missing from your translation, place l10n.jar into the same directory as [locdiff](https://github.com/romovs/amber/releases/download/1.30.0/locdiff.zip) (source is [here](https://github.com/romovs/amber/blob/master/etc/locdiff/Main.java)) utility and execute from a command line by passing the language code of your localization as an argument e.g.:
 
 Windows: `run.bat ru`   
 OS X/Linux: `./run.sh ru`
+
+This will generate two types of files:
+
+`*_missing.properties` - Strings existing in English files, but missing from localized files.   
+`*_extra.properties` - String existing in localized files, but not in English files.

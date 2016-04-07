@@ -9,11 +9,11 @@ Translations are stored inside the l10n directory within l10n.jar. English files
 * pagina_en.properties - Pagina (extended tooltip text, lores, etc)
 * tooltip_en.properties - Tooltips
 * window_en.properties - Window titles
-* label_en.properties - Labels
+* label_en.properties - Labels (including some hardcoded in the client strings and tooltips)
 * msg_en.properties - System messages
 * action_en.properties - Tooltips for actions menu
 
-All files use UNIX style lines endings and UTF-8 encoding and have a `KEY = VALUE` structure, for example:
+All files use UNIX style lines endings and UTF-8 encoding (**without** BOM) and have a `KEY = VALUE` structure, for example:
 ```
 Pick\ cone = Pick cone
 gfx/invobjs/ashenrobe = Ashen Robes

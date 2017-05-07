@@ -39,7 +39,7 @@ i{"Ettinaz saw the signs"}
 
 Since base English files are generated directly from the client, i.e. from the resources so far discovered by the character, some things might be missing. Thus the base files will be periodically updated to include new strings.
 
-In order to get list of strings missing from your translation, place l10n.jar into the same directory as [locdiff](https://github.com/romovs/amber/releases/download/1.56.0/locdiff.zip) (source is [here](https://github.com/romovs/amber/blob/master/etc/loc/Main.java)) utility and execute from a command line by passing the language code of your localization as an argument e.g.:
+In order to get list of strings missing from your translation, place l10n.jar into the same directory as [locdiff](https://github.com/romovs/amber/releases/download/1.57.0/locdiff.zip) (source is [here](https://github.com/romovs/amber/blob/master/etc/loc/Main.java)) utility and execute from a command line by passing the language code of your localization as an argument e.g.:
 
 Windows: `run.bat ru`   
 OS X/Linux: `./run.sh ru`
